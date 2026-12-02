@@ -1,0 +1,188 @@
+
+# ============================================================
+# AIR TEMPERATURE TIME SERIES FORECASTING PROJECT
+# Project: Monthly Mean Surface Air Temperature Prediction
+# Location: Changi Climate Station, Singapore
+# Purpose: Keep the GitHub repository clean and reproducible
+# ============================================================
+
+
+# ------------------------------------------------------------
+# 1. PYTHON CACHE AND COMPILED FILES
+# ------------------------------------------------------------
+__pycache__/
+*.py[cod]
+*$py.class
+*.pyo
+*.pyd
+
+
+# ------------------------------------------------------------
+# 2. JUPYTER NOTEBOOK FILES
+# ------------------------------------------------------------
+.ipynb_checkpoints/
+*/.ipynb_checkpoints/
+**/.ipynb_checkpoints/
+*.nbtmp
+
+
+# ------------------------------------------------------------
+# 3. VIRTUAL ENVIRONMENTS
+# ------------------------------------------------------------
+venv/
+env/
+ENV/
+.venv/
+virtualenv/
+.python-version
+
+
+# ------------------------------------------------------------
+# 4. PYTHON PACKAGING AND BUILD FILES
+# ------------------------------------------------------------
+build/
+dist/
+*.egg
+*.egg-info/
+.eggs/
+wheels/
+pip-wheel-metadata/
+share/python-wheels/
+
+
+# ------------------------------------------------------------
+# 5. MACHINE LEARNING MODEL ARTIFACTS
+# ------------------------------------------------------------
+*.pkl
+*.pickle
+*.joblib
+*.h5
+*.hdf5
+*.keras
+*.pt
+*.pth
+*.onnx
+*.model
+
+# Uncomment if you want to track selected final models:
+# !models/final_model.pkl
+# !models/final_model.joblib
+
+
+# ------------------------------------------------------------
+# 6. TIME SERIES FORECASTING OUTPUTS
+# ------------------------------------------------------------
+forecast_outputs/
+predictions/
+temporary_forecasts/
+*.forecast
+*.prediction
+
+# Uncomment if you want to keep selected project results:
+# !results/final_forecast.csv
+# !results/model_comparison.csv
+
+
+# ------------------------------------------------------------
+# 7. EXPERIMENTS, LOGS AND CHECKPOINTS
+# ------------------------------------------------------------
+logs/
+*.log
+*.out
+*.err
+*.tmp
+*.temp
+*.bak
+*.old
+
+mlruns/
+mlartifacts/
+checkpoints/
+tensorboard/
+runs/
+
+
+# ------------------------------------------------------------
+# 8. DATA SCIENCE AND VISUALIZATION TEMPORARY FILES
+# ------------------------------------------------------------
+*.parquet.tmp
+*.csv.tmp
+*.xlsx.tmp
+*.png.tmp
+*.jpg.tmp
+
+# Temporary exported plots
+temp_plots/
+temporary_visualizations/
+
+
+# ------------------------------------------------------------
+# 9. OPERATING SYSTEM FILES
+# ------------------------------------------------------------
+.DS_Store
+.AppleDouble
+.LSOverride
+Thumbs.db
+Desktop.ini
+$RECYCLE.BIN/
+
+
+# ------------------------------------------------------------
+# 10. IDE AND EDITOR CONFIGURATIONS
+# ------------------------------------------------------------
+.vscode/
+.idea/
+*.sublime-workspace
+*.sublime-project
+*.swp
+*.swo
+*~
+
+
+# ------------------------------------------------------------
+# 11. ENVIRONMENT VARIABLES AND SENSITIVE CONFIGURATION
+# ------------------------------------------------------------
+.env
+.env.*
+!.env.example
+secrets/
+credentials/
+*.pem
+*.key
+
+
+# ------------------------------------------------------------
+# 12. TESTING AND COVERAGE FILES
+# ------------------------------------------------------------
+.pytest_cache/
+.coverage
+.coverage.*
+htmlcov/
+.tox/
+.nox/
+coverage.xml
+
+
+# ------------------------------------------------------------
+# 13. TEMPORARY ARCHIVES AND EXTRACTED FILES
+# ------------------------------------------------------------
+*.zip
+*.tar
+*.tar.gz
+*.7z
+*.rar
+
+# ------------------------------------------------------------
+# 14. LOCAL DATABASE AND TEMPORARY STORAGE
+# ------------------------------------------------------------
+*.db
+*.sqlite
+*.sqlite3
+.cache/
+tmp/
+temp/
+
+
+# ============================================================
+# END OF AIR TEMPERATURE PROJECT .GITIGNORE
+# ============================================================
